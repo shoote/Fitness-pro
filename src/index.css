@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* 👈 ADD THIS FOR MANUALLY TOGGLED DARK MODE IN TAILWIND v4 */
+@custom-variant dark (&:where(.dark, .dark *));
